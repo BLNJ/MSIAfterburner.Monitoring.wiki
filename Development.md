@@ -1,5 +1,3 @@
-# Development
-
 MSI Afterburner expects 4 functions to call the plugin.
 In order to Export those methods all need to be static and must have the exact Header as seen below.
 
